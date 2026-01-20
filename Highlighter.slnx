@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Highlighter.Domain/Highlighter.Domain.csproj" Id="1b330bf5-f90d-4cc9-a2c9-4fa7be35f54c" />
+  </Folder>
+  <Project Path="src/Highlighter.Bot/Highlighter.Bot.csproj" />
+</Solution>
