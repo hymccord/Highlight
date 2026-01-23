@@ -11,7 +11,16 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
     <PackageReference Include="NetCord.Hosting.Services" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Highlighter.Domain\Highlighter.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
